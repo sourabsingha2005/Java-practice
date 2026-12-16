@@ -1,10 +1,12 @@
-# PURPSOSE
+# PURPOSE
 
-This is a personal repo and  will be used for tracking -
- *daily progamming practice 
- *improving my skills, problem-solving abilites
- *understanding of DSA 
- *LEETCODE solution
+This is a personal repository used for tracking my programming journey.
+
+- Daily programming practice
+- Improving my programming skills
+- Developing problem-solving abilities
+- Understanding Data Structures and Algorithms (DSA)
+- Practicing and maintaining LeetCode solutions
 
 # (2)
 This repo will also be used to track progress for learning of Backend engineering.
